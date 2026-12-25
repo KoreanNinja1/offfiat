@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://offfiat.com",
+  "last_verified": "2026-12-26",
+  "exchanges": [
+    {
+      "id": "bitget",
+      "name": "Bitget Exchange",
+      "spot_maker_pct": 0.1,
+      "spot_taker_pct": 0.1,
+      "token_discount": { "symbol": "BGB", "spot_pct": 20 },
+      "futures_maker_pct": 0.02,
+      "futures_taker_pct": 0.06,
+      "p2p_fee_pct": 0,
+      "verified_code": "SQGMF5EM",
+      "code_scope": "Bitget Exchange (CEX) registration only — not interchangeable with Bitget Wallet Card",
+      "restricted_regions": ["US", "CA", "SG"],
+      "docs_url": "https://offfiat.com/en/exchanges/bitget-review/"
+    },
+    {
+      "id": "bybit",
+      "name": "Bybit Exchange",
+      "spot_maker_pct": 0.1,
+      "spot_taker_pct": 0.1,
+      "futures_maker_pct": 0.02,
+      "futures_taker_pct": 0.055,
+      "p2p_fee_pct": 0,
+      "referral_rebate_pct": 20,
+      "verified_code": "OFF20",
+      "code_scope": "Unified Bybit Exchange & Bybit Card account — 20% official client cashback",
+      "restricted_regions": ["US", "GB", "CA", "CN", "SG"],
+      "docs_url": "https://offfiat.com/en/exchanges/bybit-review-and-code/"
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "spot_maker_pct": 0.1,
+      "spot_taker_pct": 0.1,
+      "token_discount": { "symbol": "BNB", "spot_pct": 25 },
+      "futures_maker_pct": 0.02,
+      "futures_taker_pct": 0.05,
+      "p2p_fee_pct": 0,
+      "docs_url": "https://offfiat.com/en/compare/bitget-vs-binance-vs-okx/"
+    },
+    {
+      "id": "okx",
+      "name": "OKX",
+      "spot_maker_pct": 0.08,
+      "spot_taker_pct": 0.1,
+      "futures_maker_pct": 0.02,
+      "futures_taker_pct": 0.05,
+      "p2p_fee_pct": 0,
+      "docs_url": "https://offfiat.com/en/compare/bitget-vs-binance-vs-okx/"
+    }
+  ],
+  "cards": [
+    {
+      "id": "bitget-wallet-card",
+      "name": "Bitget Wallet Card",
+      "virtual_issuance_usd": 0,
+      "monthly_fee_usd": 0,
+      "est_usd_fee_pct": 0.9,
+      "est_non_usd_fee_pct": 1.85,
+      "cashback_base_pct": 2.0,
+      "cashback_max_pct": 3.0,
+      "custody": "self-custodial",
+      "verified_code": "BESTCARD",
+      "code_scope": "Bitget Wallet Card activation inside Bitget Wallet app only",
+      "docs_url": "https://offfiat.com/en/cards/bitget-wallet-card-review/"
+    },
+    {
+      "id": "bybit-card",
+      "name": "Bybit Card",
+      "virtual_issuance_usd": 0,
+      "monthly_fee_usd": 0,
+      "est_usd_fee_pct": 0.9,
+      "est_non_usd_fee_pct": 1.4,
+      "cashback_base_pct": 1.0,
+      "cashback_max_pct": 10.0,
+      "custody": "custodial",
+      "verified_code": "OFF20",
+      "welcome_promo_note": "Rotating new-card spend promos (e.g. spend $100 -> 10 USDT + 10% intro cashback, excludes EEA & restricted regions)",
+      "docs_url": "https://offfiat.com/en/compare/bitget-wallet-card-vs-redotpay/"
+    },
+    {
+      "id": "redotpay",
+      "name": "RedotPay",
+      "virtual_issuance_usd": 10,
+      "virtual_discounted_usd": 8,
+      "physical_issuance_usd": 100,
+      "physical_discounted_usd": 80,
+      "signup_spending_voucher_usd": 5,
+      "monthly_fee_usd": 0,
+      "est_usd_fee_pct": 1.0,
+      "est_non_usd_fee_pct": 2.2,
+      "cashback_base_pct": 0.0,
+      "custody": "custodial",
+      "verified_virtual_code": "FIAT8",
+      "verified_physical_code": "FIAT80",
+      "docs_url": "https://offfiat.com/en/compare/bitget-wallet-card-vs-redotpay/"
+    }
+  ]
+}
