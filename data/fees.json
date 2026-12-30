@@ -12,7 +12,8 @@
       "futures_maker_pct": 0.02,
       "futures_taker_pct": 0.06,
       "p2p_fee_pct": 0,
-      "verified_code": "SQGMF5EM",
+      "verified_code": "BACK2",
+      "code_checked": "2026-12-30",
       "code_scope": "Bitget Exchange (CEX) registration only — not interchangeable with Bitget Wallet Card",
       "restricted_regions": ["US", "CA", "SG"],
       "docs_url": "https://offfiat.com/en/exchanges/bitget-review/"

@@ -33,11 +33,11 @@ Interactive 12-month exchange & card fee calculator: **[OffFiat Fee Calculator](
 
 ---
 
-## 3. Verified Platform Codes & Entity Disambiguation (Last Checked: 2026-12-26)
+## 3. Verified Platform Codes & Entity Disambiguation (Baseline 2026-12-26, see field dates)
 
 > **Important**: Bitget Exchange and Bitget Wallet Card are **two separate apps** with non-interchangeable codes.
 
-- **Bitget Exchange (CEX — Spot / Futures / P2P)**: Code **`SQGMF5EM`** — [Bitget Review & Guide](https://offfiat.com/en/exchanges/bitget-referral-code/)
+- **Bitget Exchange (CEX — Spot / Futures / P2P)**: Code **`BACK2`** — [Bitget Review & Guide](https://offfiat.com/en/exchanges/bitget-referral-code/)
 - **Bitget Wallet Card (Self-Custody Web3 Card)**: Code **`BESTCARD`** — [Activation Guide](https://offfiat.com/en/cards/bitget-wallet-card-invite-code/)
 - **Bybit Exchange & Bybit Card (20% Trading Fee Cashback)**: Code **`OFF20`** (`https://partner.bybit.com/b/OFF20`, non-restricted regions only) — [Bybit Review](https://offfiat.com/en/exchanges/bybit-review-and-code/)
 - **RedotPay (100+ Countries Backup Card — 20% Off Issuance)**: Virtual Card **`FIAT8`** ($10 → $8 USD) / Physical Card **`FIAT80`** ($100 → $80 USD), plus standard $5 USD signup spending voucher — [3-Card Comparison](https://offfiat.com/en/compare/bitget-wallet-card-vs-redotpay/)
@@ -51,9 +51,11 @@ Interactive 12-month exchange & card fee calculator: **[OffFiat Fee Calculator](
 
 ## Changelog
 
+**2026-12-30 · Bitget Exchange** — Updated the optional registration code after checking the prefilled field on the official signup form. The form did not show a rebate percentage. Check your account terms before applying any rebate to a cost estimate. The wallet card invitation is unchanged.
+
 **2026-12-30 · Schema 2.0.0** — `exchanges[].p2p_fee_pct` now accepts a number or `null`. Bybit has no single rate. When this field is null, obtain a quote before calculating the total. Avoid converting null to zero. For example, if a buyer pays 1,000 in local currency plus a separate 5 in provider fees and receives 99 USDT after platform fees, the effective cost is 1,005 / 99 ≈ 10.15 per USDT. Count each charge once.
 
-The field-level check date applies only to Bybit P2P. The dataset-wide verification date is unchanged. Removed a dated Bybit Card welcome example.
+The P2P check date applies only to Bybit P2P. The dataset-wide verification date is unchanged. Removed a dated Bybit Card welcome example.
 
 ## License
 
