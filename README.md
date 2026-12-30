@@ -11,9 +11,13 @@ Open-source, structured fee dataset maintained by **[OffFiat.com](https://offfia
 | Exchange | Spot Maker / Taker | Futures Maker / Taker | P2P Fee | Token / Rebate Perk | Restricted Markets |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Bitget Exchange** | 0.10% / 0.10% | 0.02% / 0.06% | 0% | 20% BGB spot discount (`0.08%`) | US, Canada, Singapore, select regions |
-| **Bybit Exchange** | 0.10% / 0.10% | 0.02% / 0.055% | 0% | **20% official client cashback** (`OFF20`) | US, UK, Canada, Mainland China, Singapore |
+| **Bybit Exchange** | 0.10% / 0.10% | 0.02% / 0.055% | [Variable](https://www.bybit.com/en/help-center/article/P2P-on-Bybit-Fees-Explained) | **20% official client cashback** (`OFF20`) | US, UK, Canada, Mainland China, Singapore |
 | **Binance** | 0.10% / 0.10% | 0.02% / 0.05% | 0% | 25% BNB spot discount (`0.075%`) | US (global), Canada, select regions |
 | **OKX** | 0.08% / 0.10% | 0.02% / 0.05% | 0% | 0.08% base spot maker | US, Canada, select regions |
+
+For Bybit P2P, match the fiat currency, maker or taker role, advertiser tier, verification type and ad direction to the [fee schedule](https://www.bybit.com/en/help-center/article/P2P-on-Bybit-Fees-Explained). Bybit lists no transaction fee for currencies outside its table. Check payment provider charges separately. The trading cashback figure does not establish a P2P rebate.
+
+OffFiat may earn a commission from partner links. Check the terms shown to your account before signing up.
 
 Interactive 12-month exchange & card fee calculator: **[OffFiat Fee Calculator](https://offfiat.com/en/tools/crypto-card-fee-calculator/)**
 
@@ -24,7 +28,7 @@ Interactive 12-month exchange & card fee calculator: **[OffFiat Fee Calculator](
 | Card | Virtual Fee | Monthly Fee | Est. Non-USD Cost | Cashback / Welcome Perks | Custody |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Bitget Wallet Card** | **$0** | $0 | ~1.85% | **2%–3% Assetback** (USDC/WBTC/XAUt/stocks) | Self-custody Web3 wallet |
-| **Bybit Card** | **$0** | $0 | ~1.40% (EEA) | **1%–10% Cashback** + new-card spend promos (e.g. spend $100 → 10 USDT, non-EEA) | Custodial (unified w/ Bybit CEX) |
+| **Bybit Card** | **$0** | $0 | ~1.40% (EEA) | **1%–10% Cashback** | Custodial (unified w/ Bybit CEX) |
 | **RedotPay** | **$8** *(std $10)* | $0 (Std) | ~2.20% | **$5 USD signup spending voucher** + 0% std cashback (Pro $12.90/mo) | Custodial app (100+ countries) |
 
 ---
@@ -44,6 +48,12 @@ Interactive 12-month exchange & card fee calculator: **[OffFiat Fee Calculator](
 
 - `data/fees.json`: Structured JSON mirror of OffFiat's YAML fee registries for researchers, calculators, and AI retrieval.
 - Full multi-language research (EN / ES / AR / VI): **[https://offfiat.com](https://offfiat.com)** • **[llms.txt](https://offfiat.com/llms.txt)**
+
+## Changelog
+
+**2026-12-30 · Schema 2.0.0** — `exchanges[].p2p_fee_pct` now accepts a number or `null`. Bybit has no single rate. When this field is null, obtain a quote before calculating the total. Avoid converting null to zero. For example, if a buyer pays 1,000 in local currency plus a separate 5 in provider fees and receives 99 USDT after platform fees, the effective cost is 1,005 / 99 ≈ 10.15 per USDT. Count each charge once.
+
+The field-level check date applies only to Bybit P2P. The dataset-wide verification date is unchanged. Removed a dated Bybit Card welcome example.
 
 ## License
 

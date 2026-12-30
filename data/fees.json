@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "source": "https://offfiat.com",
   "last_verified": "2026-12-26",
   "exchanges": [
@@ -24,7 +24,10 @@
       "spot_taker_pct": 0.1,
       "futures_maker_pct": 0.02,
       "futures_taker_pct": 0.055,
-      "p2p_fee_pct": 0,
+      "p2p_fee_pct": null,
+      "p2p_fee_model": "variable",
+      "p2p_fee_source": "https://www.bybit.com/en/help-center/article/P2P-on-Bybit-Fees-Explained",
+      "p2p_fee_checked": "2026-12-30",
       "referral_rebate_pct": 20,
       "verified_code": "OFF20",
       "code_scope": "Unified Bybit Exchange & Bybit Card account — 20% official client cashback",
@@ -79,7 +82,7 @@
       "cashback_max_pct": 10.0,
       "custody": "custodial",
       "verified_code": "OFF20",
-      "welcome_promo_note": "Rotating new-card spend promos (e.g. spend $100 -> 10 USDT + 10% intro cashback, excludes EEA & restricted regions)",
+      "welcome_promo_note": "Check the current offer in your region before counting any welcome bonus.",
       "docs_url": "https://offfiat.com/en/compare/bitget-wallet-card-vs-redotpay/"
     },
     {
